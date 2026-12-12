@@ -1,13 +1,21 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { ArrowLeft } from "lucide-react";
 import MemoriesGallery from "@/components/memories/MemoriesGallery";
+import { MEMORY_PHOTOS } from "@/lib/memories";
+import { getMemoryPhotos } from "@/lib/memories-server";
 
 export const metadata: Metadata = {
   title: "Memories | Swanta's 30th Birthday Celebration",
   description:
     "A little collection of favourite memories gathered for Swanta's 30th birthday.",
 };
+
+async function MemoryDeck() {
+  const photos = await getMemoryPhotos();
+  return <MemoriesGallery initialPhotos={photos} />;
+}
 
 export default function MemoriesPage() {
   return (
@@ -41,11 +49,14 @@ export default function MemoriesPage() {
           </h1>
           <p className="mt-6 text-base leading-8 text-muted sm:text-lg">
             Some moments are too good to keep still. Swipe through the memories
-            and tap any photo to see it up close.
+            and tap any photo to see it up close &mdash; and add one of your own
+            to the deck.
           </p>
         </div>
 
-        <MemoriesGallery />
+        <Suspense fallback={<MemoriesGallery initialPhotos={MEMORY_PHOTOS} />}>
+          <MemoryDeck />
+        </Suspense>
       </section>
     </main>
   );

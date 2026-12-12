@@ -7,6 +7,13 @@ export type Wish = {
   created_at: string;
 };
 
+export type MemoryRow = {
+  id: string;
+  storage_path: string;
+  uploader_name: string | null;
+  created_at: string;
+};
+
 export type Profile = {
   id: string;
   is_celebrant: boolean;

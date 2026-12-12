@@ -11,38 +11,55 @@ import {
 import {
   ChevronLeft,
   ChevronRight,
+  ImagePlus,
   Images,
   Maximize2,
   X,
 } from "lucide-react";
-import { MEMORY_PHOTOS } from "@/lib/memories";
+import AddMemoryDialog from "@/components/memories/AddMemoryDialog";
+import Button from "@/components/ui/button";
+import type { MemoryPhoto } from "@/lib/memories";
+
+type MemoriesGalleryProps = {
+  initialPhotos: MemoryPhoto[];
+};
 
 const SWIPE_THRESHOLD = 70;
 
-function wrapIndex(index: number) {
-  return (index + MEMORY_PHOTOS.length) % MEMORY_PHOTOS.length;
+function wrapIndex(index: number, total: number) {
+  return (index + total) % total;
 }
 
-export default function MemoriesGallery() {
+export default function MemoriesGallery({
+  initialPhotos,
+}: MemoriesGalleryProps) {
   const reduceMotion = useReducedMotion();
+  const [photos, setPhotos] = useState(initialPhotos);
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState(1);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const [isAddOpen, setIsAddOpen] = useState(false);
 
-  const total = MEMORY_PHOTOS.length;
+  const total = photos.length;
   const isLightboxOpen = lightboxIndex !== null;
   const lightboxPhoto =
-    lightboxIndex === null ? null : MEMORY_PHOTOS[lightboxIndex];
+    lightboxIndex === null ? null : photos[lightboxIndex];
 
-  const go = useCallback((nextDirection: number) => {
-    setDirection(nextDirection);
-    setIndex((current) => wrapIndex(current + nextDirection));
-  }, []);
+  const go = useCallback(
+    (nextDirection: number) => {
+      setDirection(nextDirection);
+      setIndex((current) => wrapIndex(current + nextDirection, total));
+    },
+    [total],
+  );
 
-  const goTo = useCallback((nextIndex: number) => {
-    setDirection(nextIndex > index ? 1 : -1);
-    setIndex(wrapIndex(nextIndex));
-  }, [index]);
+  const goTo = useCallback(
+    (nextIndex: number) => {
+      setDirection(nextIndex > index ? 1 : -1);
+      setIndex(wrapIndex(nextIndex, total));
+    },
+    [index, total],
+  );
 
   const openLightbox = useCallback((photoIndex: number) => {
     setLightboxIndex(photoIndex);
@@ -52,11 +69,27 @@ export default function MemoriesGallery() {
     setLightboxIndex(null);
   }, []);
 
-  const stepLightbox = useCallback((nextDirection: number) => {
-    setLightboxIndex((current) =>
-      current === null ? current : wrapIndex(current + nextDirection),
-    );
-  }, []);
+  const stepLightbox = useCallback(
+    (nextDirection: number) => {
+      setLightboxIndex((current) =>
+        current === null ? current : wrapIndex(current + nextDirection, total),
+      );
+    },
+    [total],
+  );
+
+  const openAddDialog = useCallback(() => setIsAddOpen(true), []);
+  const closeAddDialog = useCallback(() => setIsAddOpen(false), []);
+
+  const handleMemoryAdded = useCallback(
+    (photo: MemoryPhoto) => {
+      if (photos.some((item) => item.src === photo.src)) return;
+      setDirection(1);
+      setIndex(photos.length);
+      setPhotos([...photos, photo]);
+    },
+    [photos],
+  );
 
   useEffect(() => {
     if (!isLightboxOpen) return;
@@ -85,13 +118,13 @@ export default function MemoriesGallery() {
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (isLightboxOpen) return;
+      if (isLightboxOpen || isAddOpen) return;
       if (event.key === "ArrowRight") go(1);
       if (event.key === "ArrowLeft") go(-1);
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [go, isLightboxOpen]);
+  }, [go, isLightboxOpen, isAddOpen]);
 
   const handleDragEnd = (_: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
     if (info.offset.x < -SWIPE_THRESHOLD || info.velocity.x < -350) {
@@ -101,10 +134,13 @@ export default function MemoriesGallery() {
     }
   };
 
-  const stack = [0, 1, 2].map((offset) => {
-    const photoIndex = wrapIndex(index + offset);
-    return { offset, photoIndex, photo: MEMORY_PHOTOS[photoIndex] };
-  }).reverse();
+  const stack = [0, 1, 2]
+    .filter((offset) => offset < total)
+    .map((offset) => {
+      const photoIndex = wrapIndex(index + offset, total);
+      return { offset, photoIndex, photo: photos[photoIndex] };
+    })
+    .reverse();
 
   return (
     <>
@@ -237,11 +273,24 @@ export default function MemoriesGallery() {
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-blush text-berry">
               <Images className="h-4 w-4" strokeWidth={1.7} aria-hidden="true" />
             </span>
-            <span>{total} memories in this collection</span>
+            <span>
+              {total} memories in this collection
+            </span>
+          </div>
+
+          <div className="mt-8 rounded-2xl border border-line bg-surface/60 p-5">
+            <Button onClick={openAddDialog}>
+              <ImagePlus className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+              Add a memory
+            </Button>
+            <p className="mt-3 text-xs leading-6 text-muted">
+              Have a photo of Swanta? Add it and it joins the deck in the same
+              format for everyone to see.
+            </p>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-2">
-            {MEMORY_PHOTOS.map((photo, photoIndex) => (
+            {photos.map((photo, photoIndex) => (
               <button
                 key={photo.src}
                 type="button"
@@ -319,6 +368,12 @@ export default function MemoriesGallery() {
           </motion.div>
         ) : null}
       </AnimatePresence>
+
+      <AddMemoryDialog
+        open={isAddOpen}
+        onClose={closeAddDialog}
+        onAdded={handleMemoryAdded}
+      />
     </>
   );
 }
