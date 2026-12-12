@@ -25,7 +25,7 @@ const getServerBirthdaySnapshot = (): BirthdayState => "before";
 
 const COPY: Record<BirthdayState, { eyebrow: string; lead: string }> = {
   before: {
-    eyebrow: "Thirty is on the way",
+    eyebrow: "Too cool to be thirty",
     lead: "The candles are getting ready, the love is already here, and the countdown to Swanta's 30th has begun.",
   },
   today: {

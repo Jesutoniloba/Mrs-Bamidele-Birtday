@@ -19,6 +19,12 @@ export const MEMORY_PHOTOS: MemoryPhoto[] = [
     height: 1080,
   },
   {
+    src: "/images/memories/memory-18.jpg",
+    alt: "A favourite memory of Swanta, photo 13",
+    width: 810,
+    height: 1080,
+  },
+  {
     src: "/images/memories/memory-03.jpg",
     alt: "A favourite memory of Swanta, photo 3",
     width: 720,
@@ -55,6 +61,12 @@ export const MEMORY_PHOTOS: MemoryPhoto[] = [
     height: 1080,
   },
   {
+    src: "/images/memories/memory-17.jpg",
+    alt: "A favourite memory of Swanta, photo 13",
+    width: 810,
+    height: 1080,
+  },
+  {
     src: "/images/memories/memory-09.jpg",
     alt: "A favourite memory of Swanta, photo 9",
     width: 810,
@@ -84,4 +96,24 @@ export const MEMORY_PHOTOS: MemoryPhoto[] = [
     width: 810,
     height: 1080,
   },
+  {
+    src: "/images/memories/memory-14.jpg",
+    alt: "A favourite memory of Swanta, photo 13",
+    width: 810,
+    height: 1080,
+  },
+  {
+    src: "/images/memories/memory-15.jpg",
+    alt: "A favourite memory of Swanta, photo 13",
+    width: 810,
+    height: 1080,
+  },
+  {
+    src: "/images/memories/memory-16.jpg",
+    alt: "A favourite memory of Swanta, photo 13",
+    width: 810,
+    height: 1080,
+  },
+ 
+
 ];
