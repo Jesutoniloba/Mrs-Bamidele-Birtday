@@ -90,11 +90,11 @@ export default function WishInbox({ wishes }: WishInboxProps) {
         <div className="max-w-2xl">
           <p className="inline-flex items-center gap-3 text-[0.65rem] font-medium uppercase tracking-[0.32em] text-berry">
             <span className="h-px w-8 bg-gold" aria-hidden="true" />
-            Swanta&apos;s inbox
+            Mrs Abidemi Bamidele&apos;s inbox
           </p>
           <h1 className="mt-5 font-display text-5xl font-semibold leading-[0.95] tracking-tight text-foreground sm:text-6xl">
             Wishes for your
-            <span className="block italic text-berry">30th chapter.</span>
+            <span className="block italic text-berry">50th chapter.</span>
           </h1>
           <p className="mt-6 text-base leading-8 text-muted sm:text-lg">
             Tap an envelope to open it and read your message.
@@ -227,13 +227,13 @@ export default function WishInbox({ wishes }: WishInboxProps) {
                             animate={{ rotateX: 0 }}
                           />
                           <div className="pointer-events-none absolute left-1/2 top-[108px] z-10 flex h-16 w-16 -translate-x-1/2 items-center justify-center rounded-full border border-gold/40 bg-[#FFF9F5] shadow-sm">
-                            <span className="font-display text-2xl font-semibold text-berry">30</span>
+                            <span className="font-display text-2xl font-semibold text-berry">50</span>
                           </div>
                           <div className="relative z-10 mx-auto mt-16 max-w-sm rounded-2xl border border-line bg-[#FFFCFA] px-6 py-8 text-center shadow-sm">
                             <p className="text-[0.62rem] font-medium uppercase tracking-[0.28em] text-muted">
                               A birthday note for
                             </p>
-                            <p className="mt-4 font-display text-4xl italic text-berry">Swanta</p>
+                            <p className="mt-4 font-display text-4xl italic text-berry">Mrs Abidemi Bamidele</p>
                             <p className="mt-6 font-display text-2xl text-foreground">
                               From {selectedWish.sender_name ?? "Someone special"}
                             </p>
@@ -252,13 +252,13 @@ export default function WishInbox({ wishes }: WishInboxProps) {
                         </div>
                         <article className="relative overflow-hidden rounded-[1.75rem] border border-line bg-[#FFFBF8] px-6 py-8 shadow-[0_24px_70px_-35px_rgba(59,42,44,0.45)] sm:px-10 sm:py-10">
                           <div className="pointer-events-none absolute right-5 top-5 flex h-14 w-14 rotate-[12deg] items-center justify-center rounded-full border border-gold/35 bg-gold-soft/30 text-berry">
-                            <span className="font-display text-lg font-semibold">30</span>
+                            <span className="font-display text-lg font-semibold">50</span>
                           </div>
                           <p className="text-[0.62rem] font-medium uppercase tracking-[0.28em] text-muted">
                             {formatDate(selectedWish.created_at)}
                           </p>
                           <p className="mt-5 font-display text-3xl italic text-berry sm:text-4xl">
-                            Dear Swanta,
+                            Dear Mrs Abidemi Bamidele,
                           </p>
                           <div className="mt-6 space-y-5">
                             <p className="whitespace-pre-wrap text-base leading-8 text-foreground sm:text-lg">
@@ -286,7 +286,7 @@ export default function WishInbox({ wishes }: WishInboxProps) {
                             </p>
                             <p className="mt-3 inline-flex items-center gap-2 text-xs tracking-[0.14em] text-muted">
                               <Heart className="h-3.5 w-3.5 text-berry" strokeWidth={1.7} aria-hidden="true" />
-                              For your 30th birthday
+                              For your 50th birthday
                             </p>
                           </div>
                         </article>

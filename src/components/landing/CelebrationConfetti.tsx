@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const COLORS = ["#B44B62", "#D39A54", "#F1DFC8", "#963C52", "#F2D8D8", "#F6EAE6"];
 const PIECE_COUNT = 48;
-const STORAGE_KEY = "swanta-30th-confetti";
+const STORAGE_KEY = "Mrs Abidemi Bamidele-50th-confetti";
 
 const PIECES = Array.from({ length: PIECE_COUNT }, (_, index) => ({
   left: (index * 37) % 100,

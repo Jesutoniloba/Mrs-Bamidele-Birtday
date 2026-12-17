@@ -1,11 +1,11 @@
 ﻿/**
- * Swanta's 30th birthday begins at midnight on December 15, 2026 in Lagos.
+ * Mrs Abidemi Bamidele's 50th birthday begins at midnight on DECEMBER 18, 2026 in Lagos.
  * Lagos is UTC+1 year-round, so the offset can be fixed here.
  */
 export const BIRTHDAY_TIME_ZONE = "Africa/Lagos";
-export const BIRTHDAY = new Date("2026-12-15T00:00:00+01:00");
+export const BIRTHDAY = new Date("2026-12-18T00:00:00+01:00");
 
-const BIRTHDAY_DATE_KEY = "2026-12-15";
+const BIRTHDAY_DATE_KEY = "2026-12-18";
 
 const LAGOS_DATE_FORMATTER = new Intl.DateTimeFormat("en-CA", {
   timeZone: BIRTHDAY_TIME_ZONE,
@@ -47,7 +47,7 @@ export function getCountdown(
   };
 }
 
-/** Which calendar day it is in Lagos, relative to Swanta's birthday. */
+/** Which calendar day it is in Lagos, relative to Mrs Abidemi Bamidele's birthday. */
 export function getBirthdayState(now: Date = new Date()): BirthdayState {
   const dateKey = LAGOS_DATE_FORMATTER.format(now);
 

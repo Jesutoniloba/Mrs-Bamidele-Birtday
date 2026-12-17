@@ -42,8 +42,8 @@ export default function Countdown({ className }: CountdownProps) {
   };
 
   const label = time
-    ? `${time.days} days, ${time.hours} hours, ${time.minutes} minutes and ${time.seconds} seconds until Swanta's 30th birthday`
-    : "Countdown to Swanta's 30th birthday";
+    ? `${time.days} days, ${time.hours} hours, ${time.minutes} minutes and ${time.seconds} seconds until Mrs Abidemi Bamidele's 50th birthday`
+    : "Countdown to Mrs Abidemi Bamidele's 50th birthday";
 
   const caption = (() => {
     if (time === null) return "Counting down";

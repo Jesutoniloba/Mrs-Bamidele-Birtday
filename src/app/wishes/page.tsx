@@ -4,8 +4,8 @@ import { ArrowLeft, Heart } from "lucide-react";
 import WishForm from "@/components/wishes/WishForm";
 
 export const metadata: Metadata = {
-  title: "Send a Wish | Swanta's 30th Birthday Celebration",
-  description: "Leave a birthday wish for Swanta as she celebrates her 30th.",
+  title: "Send a Wish | Mrs Abidemi Bamidele's 50th Birthday Celebration",
+  description: "Leave a birthday wish for Mrs Abidemi Bamidele as she celebrates her 50th.",
 };
 
 export default function WishesPage() {
@@ -37,11 +37,11 @@ export default function WishesPage() {
             </p>
             <h1 className="font-display text-5xl font-semibold leading-[0.95] tracking-tight text-balance text-foreground sm:text-6xl">
               Leave a little love
-              <span className="block italic text-berry">for her 30th.</span>
+              <span className="block italic text-berry">for her 50th.</span>
             </h1>
             <p className="mt-6 max-w-lg text-base leading-8 text-muted sm:text-lg">
               Write a wish, a prayer, a memory, or a cheer for the beautiful
-              chapter ahead. Your note will be part of Swanta&apos;s birthday keepsake.
+              chapter ahead. Your note will be part of Mrs Abidemi Bamidele&apos;s birthday keepsake.
             </p>
 
             <div className="mt-10 rounded-[1.75rem] border border-line bg-[#F7ECE8] p-6">

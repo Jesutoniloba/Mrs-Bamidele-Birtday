@@ -65,8 +65,8 @@ export default function WishForm() {
 
   const validate = () => {
     const nextErrors: { name?: string; message?: string } = {};
-    if (!name.trim()) nextErrors.name = "Please add your name so Swanta knows who this is from.";
-    if (!message.trim()) nextErrors.message = "Write a little message for Swanta.";
+    if (!name.trim()) nextErrors.name = "Please add your name so Mrs Abidemi Bamidele knows who this is from.";
+    if (!message.trim()) nextErrors.message = "Write a little message for Mrs Abidemi Bamidele.";
     else if (message.trim().length < 10) nextErrors.message = "Make it just a bit longer so she can feel the love.";
     setLocalErrors(nextErrors);
     return Object.keys(nextErrors).length === 0;
@@ -87,7 +87,7 @@ export default function WishForm() {
         className="relative overflow-hidden rounded-[2rem] border border-line bg-[#FFFBF8] p-8 shadow-[0_24px_70px_-35px_rgba(59,42,44,0.4)] sm:p-10"
       >
         <div className="pointer-events-none absolute right-6 top-6 flex h-16 w-16 rotate-[12deg] items-center justify-center rounded-full border border-gold/40 bg-gold-soft/40 text-berry">
-          <span className="font-display text-xl font-semibold">30</span>
+          <span className="font-display text-xl font-semibold">50</span>
         </div>
         <div className="flex h-14 w-14 items-center justify-center rounded-full bg-blush text-berry">
           <CheckCircle2 className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
@@ -96,15 +96,15 @@ export default function WishForm() {
           Your note was sent
         </p>
         <h2 className="mt-4 font-display text-4xl font-semibold leading-[1] tracking-tight text-foreground sm:text-5xl">
-          Swanta is going to
+          Mrs Abidemi Bamidele is going to
           <span className="block italic text-berry">love this.</span>
         </h2>
         <p className="mt-5 max-w-md text-base leading-8 text-muted">
-          Thank you for celebrating her 30th. Your wish has been saved for Swanta.
+          Thank you for celebrating her 50th. Your wish has been saved for Mrs Abidemi Bamidele.
         </p>
 
         <div className="mt-8 rounded-2xl border border-line bg-background/70 p-6">
-          <p className="font-display text-2xl italic text-berry">Dear Swanta,</p>
+          <p className="font-display text-2xl italic text-berry">Dear Mrs Abidemi Bamidele,</p>
           <p className="mt-4 text-sm leading-8 text-foreground">&ldquo;{message.trim()}&rdquo;</p>
           <p className="mt-6 font-display text-xl italic text-foreground">With love, {name.trim()}</p>
         </div>
@@ -140,13 +140,13 @@ export default function WishForm() {
     >
       <div className="pointer-events-none absolute -right-3 top-8 flex h-20 w-20 rotate-[14deg] items-center justify-center rounded-full border-2 border-gold/40 bg-gold-soft/30">
         <div className="text-center">
-          <span className="block font-display text-2xl font-semibold leading-none text-berry">30</span>
+          <span className="block font-display text-2xl font-semibold leading-none text-berry">50</span>
           <span className="block text-[0.45rem] uppercase tracking-[0.18em] text-muted">years</span>
         </div>
       </div>
 
       <div className="mb-8 border-b border-line pb-6 pr-16">
-        <p className="font-display text-3xl italic text-berry">Dear Swanta,</p>
+        <p className="font-display text-3xl italic text-berry">Dear Mrs Abidemi Bamidele,</p>
         <p className="mt-3 text-sm leading-7 text-muted">
           Write your birthday note below. Your name will be included with your wish.
         </p>
@@ -169,7 +169,7 @@ export default function WishForm() {
               setMessage(event.target.value);
               setLocalErrors((current) => ({ ...current, message: undefined }));
             }}
-            placeholder="Happy 30th, Swanta! I hope this new chapter brings you..."
+            placeholder="Happy 50th, Mrs Abidemi Bamidele! I hope this new chapter brings you..."
             rows={7}
             className="paper-lines bg-transparent"
           />
@@ -256,7 +256,7 @@ export default function WishForm() {
         <div className="flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="flex items-center gap-2 text-xs text-muted">
             <Camera className="h-3.5 w-3.5" strokeWidth={1.6} aria-hidden="true" />
-            Your note goes to Swanta&apos;s birthday inbox.
+            Your note goes to Mrs Abidemi Bamidele&apos;s birthday inbox.
           </p>
           <Button type="submit" disabled={pending}>
             {pending ? (

@@ -266,7 +266,7 @@ export default function MemoriesGallery({
           </h2>
           <p className="mt-6 text-base leading-8 text-muted sm:text-lg">
             Drag the card, tap the arrows, or open it full screen. These are
-            little pieces of Swanta&apos;s world, gathered here for her 30th.
+            little pieces of Mrs Abidemi Bamidele&apos;s world, gathered here for her 50th.
           </p>
 
           <div className="mt-8 flex items-center gap-3 text-sm text-muted">
@@ -284,7 +284,7 @@ export default function MemoriesGallery({
               Add a memory
             </Button>
             <p className="mt-3 text-xs leading-6 text-muted">
-              Have a photo of Swanta? Add it and it joins the deck in the same
+              Have a photo of Mrs Abidemi Bamidele? Add it and it joins the deck in the same
               format for everyone to see.
             </p>
           </div>

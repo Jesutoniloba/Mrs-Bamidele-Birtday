@@ -6,7 +6,7 @@ import WishTeaser from "@/components/landing/WishTeaser";
 export default function Home() {
   return (
     <main className="relative flex flex-1 flex-col overflow-hidden">
-      <Hero photoSrc="/images/swanta.jpg" />
+      <Hero photoSrc="/public/images/memories/file_00000000dbe482469cdbecd63373bb33.png" />
       <CelebrationMarquee />
       <WishTeaser />
       <MemoriesTeaser />

@@ -7,9 +7,9 @@ import { MEMORY_PHOTOS } from "@/lib/memories";
 import { getMemoryPhotos } from "@/lib/memories-server";
 
 export const metadata: Metadata = {
-  title: "Memories | Swanta's 30th Birthday Celebration",
+  title: "Memories | Mrs Abidemi Bamidele's 50th Birthday Celebration",
   description:
-    "A little collection of favourite memories gathered for Swanta's 30th birthday.",
+    "A little collection of favourite memories gathered for Mrs Abidemi Bamidele's 50th birthday.",
 };
 
 async function MemoryDeck() {

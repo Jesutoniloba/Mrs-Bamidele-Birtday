@@ -1,11 +1,11 @@
 ﻿export default function CelebrationMarquee() {
   const items = [
-    "Too cool to be 30",
-    "Happy 30th Swanta",
-    "Chapter 30",
-    "December 15, 2026",
-    "Thirty and golden",
-    "Celebrate Swanta",
+    "GOLDEN JUBILEE",
+    "Happy 50th Mrs Abidemi Bamidele",
+    "CHAPTER 50",
+    "DECEMBER 18, 2026",
+    "Fifty and golden",
+    "Celebrate Mrs Abidemi Bamidele",
   ];
 
   const content = (

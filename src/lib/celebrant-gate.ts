@@ -1,6 +1,6 @@
 ﻿import { createHmac, timingSafeEqual } from "node:crypto";
 
-const COOKIE_NAME = "swanta_inbox_gate";
+const COOKIE_NAME = "Mrs Abidemi Bamidele_inbox_gate";
 
 export function getCelebrantCookieName() {
   return COOKIE_NAME;
@@ -15,7 +15,7 @@ function getPassword() {
 }
 
 function expectedToken(password: string) {
-  return createHmac("sha256", password).update("swanta-30th-inbox").digest("hex");
+  return createHmac("sha256", password).update("Mrs Abidemi Bamidele-50th-inbox").digest("hex");
 }
 
 export function isCelebrantPasswordValid(input: string) {

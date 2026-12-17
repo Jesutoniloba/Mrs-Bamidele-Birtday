@@ -25,16 +25,16 @@ const getServerBirthdaySnapshot = (): BirthdayState => "before";
 
 const COPY: Record<BirthdayState, { eyebrow: string; lead: string }> = {
   before: {
-    eyebrow: "Too cool to be thirty",
-    lead: "The candles are getting ready, the love is already here, and the countdown to Swanta's 30th has begun.",
+    eyebrow: "Golden jubilee",
+    lead: "The candles are getting ready, the love is already here, and the countdown to Mrs Abidemi Bamidele's 50th has begun.",
   },
   today: {
     eyebrow: "Today is the day",
-    lead: "Thirty looks beautiful on you, Swanta. Today is for joy, laughter, and all the love you deserve.",
+    lead: "Fifty looks beautiful on you, Mrs Abidemi Bamidele. Today is for joy, laughter, and all the love you deserve.",
   },
   after: {
-    eyebrow: "A 30th to remember",
-    lead: "The candles may be out, but the love is still glowing. Thank you for celebrating Swanta's 30th.",
+    eyebrow: "A 50th to remember",
+    lead: "The candles may be out, but the love is still glowing. Thank you for celebrating Mrs Abidemi Bamidele's 50th.",
   },
 };
 
@@ -86,7 +86,7 @@ export default function Hero({ photoSrc, className }: HeroProps) {
             className="pointer-events-none absolute -left-4 -top-10 font-display text-[9rem] font-semibold leading-none tracking-[-0.06em] text-berry/[0.07] select-none sm:-left-2 sm:-top-16 sm:text-[13rem] lg:-left-8 lg:text-[16rem]"
             aria-hidden="true"
           >
-            30
+            50
           </div>
 
           <motion.p
@@ -99,11 +99,11 @@ export default function Hero({ photoSrc, className }: HeroProps) {
 
           <motion.div {...reveal(0.08)}>
             <p className="font-display text-[1.1rem] italic tracking-wide text-gold sm:text-xl">
-              Chapter thirty
+              CHAPTER FIFTY
             </p>
             <h1 className="mt-3 font-display text-5xl font-semibold leading-[0.9] tracking-tight text-balance text-foreground sm:text-7xl lg:text-[5.6rem]">
-              Happy 30th birthday,
-              <span className="mt-1 block italic text-berry">Swanta.</span>
+              Happy 50th birthday,
+              <span className="mt-1 block italic text-berry">Mrs Abidemi Bamidele.</span>
             </h1>
           </motion.div>
 
@@ -123,10 +123,10 @@ export default function Hero({ photoSrc, className }: HeroProps) {
             className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
           >
             <span className="rounded-full border border-gold/35 bg-surface/70 px-4 py-2 text-[0.62rem] font-medium uppercase tracking-[0.22em] text-muted">
-              December 15, 2026
+              DECEMBER 18, 2026
             </span>
             <span className="rounded-full border border-line bg-blush/50 px-4 py-2 text-[0.62rem] font-medium uppercase tracking-[0.22em] text-berry">
-              Thirty &amp; golden
+              Fifty &amp; golden
             </span>
           </motion.div>
 
@@ -171,7 +171,7 @@ export default function Hero({ photoSrc, className }: HeroProps) {
           >
             <div className="text-center">
               <span className="block font-display text-3xl font-semibold leading-none text-berry sm:text-4xl">
-                30
+                50
               </span>
               <span className="mt-1 block text-[0.5rem] font-medium uppercase tracking-[0.22em] text-muted">
                 &amp; golden
@@ -188,7 +188,7 @@ export default function Hero({ photoSrc, className }: HeroProps) {
               {photoSrc ? (
                 <Image
                   src={photoSrc}
-                  alt="Portrait of Swanta"
+                  alt="Portrait of Mrs Abidemi Bamidele"
                   fill
                   sizes="(min-width: 1024px) 380px, 80vw"
                   className="object-cover"
@@ -200,7 +200,7 @@ export default function Hero({ photoSrc, className }: HeroProps) {
                     S
                   </span>
                   <p className="text-[0.6rem] font-medium uppercase tracking-[0.28em] text-muted">
-                    A portrait of Swanta
+                    A portrait of Mrs Abidemi Bamidele
                   </p>
                 </div>
               )}
@@ -224,7 +224,7 @@ export default function Hero({ photoSrc, className }: HeroProps) {
 
           <div className="absolute -left-4 bottom-24 z-20 rotate-[-8deg] rounded-full border border-berry/20 bg-[#FFF9F7] px-4 py-2 shadow-sm sm:-left-8">
             <span className="font-display text-base italic text-berry sm:text-lg">
-              Too cool to be 30
+              GOLDEN JUBILEE
             </span>
           </div>
 

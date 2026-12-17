@@ -13,7 +13,7 @@ export default function WishTeaser() {
         className="pointer-events-none absolute right-[-4rem] top-[-3rem] font-display text-[10rem] leading-none text-white/10 select-none sm:text-[14rem]"
         aria-hidden="true"
       >
-        30
+        50
       </div>
       <motion.div
         {...(reduceMotion
@@ -29,15 +29,15 @@ export default function WishTeaser() {
         <div>
           <p className="inline-flex items-center gap-3 text-[0.65rem] font-medium uppercase tracking-[0.32em] text-[#F6E7D7]">
             <span className="h-px w-8 bg-gold-soft" aria-hidden="true" />
-            A note for Swanta
+            A note for Mrs Abidemi Bamidele
           </p>
           <h2 className="mt-5 font-display text-4xl font-semibold leading-[0.98] tracking-tight text-[#FFF9F7] sm:text-5xl lg:text-6xl">
             Got a wish for her
-            <span className="block italic text-[#F3DCC4]">30th chapter?</span>
+            <span className="block italic text-[#F3DCC4]">50th chapter?</span>
           </h2>
           <p className="mt-6 max-w-xl text-base leading-8 text-[#F7EDEA] sm:text-lg">
             A prayer, a funny memory, a sweet message, or a big cheer for the
-            year ahead. Leave something Swanta can smile at again and again.
+            year ahead. Leave something Mrs Abidemi Bamidele can smile at again and again.
           </p>
         </div>
 

@@ -26,7 +26,7 @@ export default function PasswordGate() {
       </div>
       <p className="mt-6 inline-flex items-center gap-3 text-[0.65rem] font-medium uppercase tracking-[0.32em] text-berry">
         <span className="h-px w-8 bg-gold" aria-hidden="true" />
-        Just for Swanta
+        Just for Mrs Abidemi Bamidele
       </p>
       <h1 className="mt-4 font-display text-4xl font-semibold leading-[1] tracking-tight text-foreground sm:text-5xl">
         Your birthday wishes
@@ -62,7 +62,7 @@ export default function PasswordGate() {
 
       <p className="mt-6 flex items-center gap-2 text-xs text-muted">
         <Sparkles className="h-3.5 w-3.5 text-gold" strokeWidth={1.6} aria-hidden="true" />
-        Private inbox for Swanta.
+        Private inbox for Mrs Abidemi Bamidele.
       </p>
     </motion.div>
   );

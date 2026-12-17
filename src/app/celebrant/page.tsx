@@ -10,8 +10,8 @@ import { isCelebrantCookieValid, getCelebrantCookieName } from "@/lib/celebrant-
 import { createAdminClient } from "@/lib/supabase/admin";
 
 export const metadata: Metadata = {
-  title: "Swanta's Wishes | Swanta's 30th Birthday Celebration",
-  description: "A private inbox of birthday wishes for Swanta.",
+  title: "Mrs Abidemi Bamidele's Wishes | Mrs Abidemi Bamidele's 50th Birthday Celebration",
+  description: "A private inbox of birthday wishes for Mrs Abidemi Bamidele.",
   robots: {
     index: false,
     follow: false,

@@ -1,4 +1,4 @@
-﻿-- Wishes for Swanta's 30th birthday.
+﻿-- Wishes for Mrs Abidemi Bamidele's 50th birthday.
 -- Public can insert wishes; only server-side privileged access should read them.
 
 create table if not exists public.wishes (

@@ -1,6 +1,6 @@
 ﻿import { ImageResponse } from "next/og";
 
-export const alt = "Swanta's 30th Birthday Celebration - December 15, 2026";
+export const alt = "Mrs Abidemi Bamidele's 50th Birthday Celebration - DECEMBER 18, 2026";
 export const size = {
   width: 1200,
   height: 630,
@@ -40,7 +40,7 @@ export default function OpengraphImage() {
             fontWeight: 600,
           }}
         >
-          30
+          50
         </div>
 
         <div
@@ -59,7 +59,7 @@ export default function OpengraphImage() {
               letterSpacing: "-0.02em",
             }}
           >
-            Swanta
+            Mrs Abidemi Bamidele
             <span style={{ color: "#B44B62" }}>.</span>
           </div>
           <div
@@ -70,7 +70,7 @@ export default function OpengraphImage() {
               color: "#7B6563",
             }}
           >
-            DECEMBER 15, 2026
+            DECEMBER 18, 2026
           </div>
         </div>
 
@@ -83,7 +83,7 @@ export default function OpengraphImage() {
               letterSpacing: "-0.04em",
             }}
           >
-            Thirty looks good
+            Fifty looks good
           </div>
           <div
             style={{
@@ -95,7 +95,7 @@ export default function OpengraphImage() {
               color: "#B44B62",
             }}
           >
-            on Swanta.
+            on Mrs Abidemi Bamidele.
           </div>
         </div>
 
@@ -109,7 +109,7 @@ export default function OpengraphImage() {
             }}
           />
           <div style={{ display: "flex", fontSize: 22, color: "#7B6563" }}>
-            A warm 30th birthday celebration
+            A warm 50th birthday celebration
           </div>
         </div>
       </div>

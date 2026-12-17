@@ -22,22 +22,22 @@ const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 const description =
-  "A warm 30th birthday celebration for Swanta. Leave a wish, browse memories, and celebrate the big day.";
+  "A warm 50th birthday celebration for Mrs Abidemi Bamidele. Leave a wish, browse memories, and celebrate the big day.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Swanta's 30th Birthday Celebration",
+  title: "Mrs Abidemi Bamidele's 50th Birthday Celebration",
   description,
   openGraph: {
-    title: "Swanta's 30th Birthday Celebration",
+    title: "Mrs Abidemi Bamidele's 50th Birthday Celebration",
     description,
     type: "website",
     locale: "en_NG",
-    siteName: "Swanta at 30",
+    siteName: "Mrs Abidemi Bamidele at 50",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Swanta's 30th Birthday Celebration",
+    title: "Mrs Abidemi Bamidele's 50th Birthday Celebration",
     description,
   },
 };

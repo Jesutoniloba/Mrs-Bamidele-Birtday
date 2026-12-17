@@ -192,7 +192,7 @@ function AddMemoryDialogContent({
               <span className="block italic text-berry">in the deck.</span>
             </h2>
             <p className="mt-5 max-w-sm text-sm leading-7 text-muted">
-              Thank you for adding to Swanta&apos;s 30th. Your photo now sits
+              Thank you for adding to Mrs Abidemi Bamidele&apos;s 50th. Your photo now sits
               with the rest of the collection.
             </p>
             <Button onClick={onClose} className="mt-8">
@@ -209,7 +209,7 @@ function AddMemoryDialogContent({
               className="mt-4 pr-10 font-display text-4xl font-semibold leading-[1] tracking-tight text-foreground"
             >
               Share a photo
-              <span className="block italic text-berry">with Swanta.</span>
+              <span className="block italic text-berry">with Mrs Abidemi Bamidele.</span>
             </h2>
             <p className="mt-4 text-sm leading-7 text-muted">
               Pick a favourite moment and it will join the memory deck for

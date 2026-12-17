@@ -56,13 +56,13 @@ export async function submitWish(
   const fieldErrors: WishActionState["fieldErrors"] = {};
 
   if (!name) {
-    fieldErrors.name = "Please add your name so Swanta knows who this is from.";
+    fieldErrors.name = "Please add your name so Mrs Abidemi Bamidele knows who this is from.";
   } else if (name.length > 80) {
     fieldErrors.name = "Name is a bit too long.";
   }
 
   if (!message) {
-    fieldErrors.message = "Write a little message for Swanta.";
+    fieldErrors.message = "Write a little message for Mrs Abidemi Bamidele.";
   } else if (message.length < 10) {
     fieldErrors.message = "Make it just a bit longer so she can feel the love.";
   } else if (message.length > 2000) {
