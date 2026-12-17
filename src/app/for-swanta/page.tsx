@@ -1,5 +1,5 @@
 ﻿import { redirect } from "next/navigation";
 
-export default function ForMrs Abidemi BamidelePage() {
+export default function ForSwantaPage() {
   redirect("/celebrant");
 }
