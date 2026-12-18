@@ -28,7 +28,7 @@ Single-package Next.js 16 App Router site (React 19, Tailwind CSS 4, Supabase-re
 - There is no test script. Verify with `npm run lint` and `npx tsc --noEmit`; don't claim tests pass.
 
 ## Known blockers
-- `.env.local` exists and holds the Supabase URL plus anon and service role keys. Deploys still need the same variables plus `NEXT_PUBLIC_SITE_URL` so share-preview links resolve outside localhost.
+- `.env.local` exists (gitignored); check that all required values are filled before relying on Supabase features. `.env.example` documents every variable. The service role key is server-only and powers the wishes inbox and memory uploads. Deploys need the same variables plus a real `NEXT_PUBLIC_SITE_URL` so share-preview links resolve outside localhost.
 - Supabase schema is applied by hand in the dashboard SQL editor (`supabase/config.toml` is absent, so `supabase db push` is not linked). The wishes inbox needs `20261212000000_create_wishes.sql`; viewer photo uploads on `/memories` need `20261212010000_create_memories.sql` (creates the `memories` table and the public `memory-photos` bucket). Without the memories migration the curated deck still renders, but uploads fail with a setup message.
 - `src/components/landing/Hero.tsx`, `src/components/landing/Countdown.tsx`, and `src/lib/countdown.ts` were restored after a NUL-byte corruption and then extended. `src/app/page.tsx` renders `Hero` with `photoSrc="/images/tolu.jpg"`; replace that file with a different portrait to change the hero image.
 

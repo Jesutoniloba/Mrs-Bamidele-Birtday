@@ -11,7 +11,7 @@ export default function SiteFooter() {
         DECEMBER 18, 2026
       </p>
       <Link
-        href="/for-Mrs Abidemi Bamidele"
+        href="/celebrant"
         className="mt-6 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-4 py-2 text-[0.68rem] font-medium tracking-[0.14em] text-muted transition-colors hover:border-berry/30 hover:text-berry"
       >
         <LockKeyhole className="h-3.5 w-3.5" strokeWidth={1.6} aria-hidden="true" />
